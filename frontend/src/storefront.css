@@ -1,0 +1,40 @@
+:root {
+  font-family: system-ui, sans-serif;
+  color: #202922;
+  background: #f5f5ef;
+  line-height: 1.5;
+}
+
+body { margin: 0; }
+.store-header {
+  background: #243d30;
+  color: white;
+  padding: 1rem max(1.25rem, calc((100% - 66rem) / 2));
+  font-size: 1.125rem;
+  font-weight: 650;
+}
+
+main { padding: clamp(2rem, 8vw, 6rem) 1rem; }
+.account {
+  max-width: 32rem;
+  margin: auto;
+  padding: clamp(1.25rem, 5vw, 2.5rem);
+  border: 1px solid #d9ded5;
+  border-radius: 0.875rem;
+  background: white;
+}
+
+h1 { margin: 0 0 0.75rem; font-size: clamp(1.6rem, 5vw, 2.25rem); }
+.profile { display: flex; align-items: center; gap: 0.875rem; margin: 1.5rem 0; overflow-wrap: anywhere; }
+.profile img { width: 3rem; height: 3rem; border-radius: 50%; }
+button {
+  cursor: pointer;
+  padding: 0.5rem 1rem;
+  background: #243d30;
+  color: white;
+  border: 0;
+  border-radius: 0.375rem;
+  font: inherit;
+}
+button:disabled { opacity: 0.65; cursor: wait; }
+[role="alert"] { color: #9e2b23; }
